@@ -2,11 +2,11 @@ services:
   blob-api:
     restart: always
     container_name: blob-api
-    image: ghcr.io/kunalmehta14/blob-api:2
+    # image: ghcr.io/kunalmehta14/blob-api:2
+    build: ./nodeapp
     ports:
       - "8050:80"
     volumes:
-      - ./nodeapp/app:/opt/app/
       # update the following with the directory 
       # with files to host via REST API
       # - <filepath>:/opt/app/build/images

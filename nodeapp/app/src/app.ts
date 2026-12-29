@@ -6,7 +6,7 @@ import cors, { CorsOptions } from 'cors';
 import winston from 'winston';
 
 // Logging settings
-const logPath = '/var/log/blobapi';
+const logPath = '/var/log';
 const logger = winston.createLogger({
     level: 'info',
     format: winston.format.json(),

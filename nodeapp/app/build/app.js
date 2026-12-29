@@ -11,7 +11,7 @@ const cors_1 = __importDefault(require("cors"));
 const winston = require('winston');
 
 // Logging settings
-const logPath = '/var/log/blobapi';
+const logPath = '/var/log';
 const logger = winston.createLogger({
     level: 'info',
     format: winston.format.json(),
