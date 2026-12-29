@@ -2,8 +2,7 @@ services:
   blob-api:
     restart: always
     container_name: blob-api
-    # image: ghcr.io/kunalmehta14/blob-api:2
-    build: ./nodeapp
+    image: ghcr.io/kunalmehta14/blob-api:3
     ports:
       - "8050:80"
     volumes:
